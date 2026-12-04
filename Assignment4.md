@@ -184,29 +184,17 @@ Our original version
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 ## Collaborations 
 
-Member	Data	Visualizations/code	Analysis & writing	Commits
-Aidan Pina	Collected 5/8 streams; data dictionary; CSV conversion	[e.g. cleaning script, if his]	Half of the written portions for each assignment; 3 Assignment 1 sketches	[links]
-Mohmed Patel	Collected 3/8 streams	Visualizations for Assignments 2, 3 and 4	Half of the written portions for each assignment; 3 Assignment 1 sketches; [markdown writeup sections]	[links]****
+
+Member | Data | Visualizations/code | Analysis & writing | 
+|----------------|-----------|-----------|-----------|
+|Aidan Pina | Collected 5/8 streams, data dictionary, CSV conversion | Visualizations for Assignments 3 and 4 | Half of the written portions for each assignment; 3 Assignment 1 sketches|
+|Mohmed Patel | Collected 3/8 streams | READMEs, Visualizations for Assignments 2, 3 and 4| Half of the written portions for each assignment; 3 Assignment 1 sketches, markdown creation and writeups |
 
 
 
-
-
-We collaborated on every assignment as equally as possible, and design decisions, analysis and writing were shared between us. Some work was done individually, such as the data collection and the data dictionary. See our GitHub repository for a rough picture of who did what. A commit under one person's name does not mean they did all the work in that file, since the other person may have started it or contributed to it.
+We collaborated on every assignment as equally as possible, and design decisions, analysis and writing were shared between us. Some work was done individually, such as the data collection and the data dictionary. See our GitHub repository for a rough picture of who did what. A commit under one person's name does not mean they did all the work in that file, since the other person may have started it or contributed to it. The table above gives a good idea of who did what. 
 
 
 
