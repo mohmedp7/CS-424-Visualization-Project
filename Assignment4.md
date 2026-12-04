@@ -158,6 +158,56 @@ Overall our understanding of the Whatnot environment became more complex as the 
 
 
 
+# Task 4 
+
+
+One challenge we encountered was figuring out how to return the dashboard to its original state. We found that while we were exploring our linked view that we didn't have a way to return to the beginning. This was difficult for us because we had no experience with Altair and later on knowing that Altair has no built in reset all implementation. From what we knew at the moment the only way to get back to the original state was to rerun the code. We did not want that to be the only way to reset so we tried to find alternatives. Our resolution to this challenge was that we found out that Altair is a python library that generates Vega-Lite specifications. From there, we learned that Vega-Lite had a default behavior of being able to double click to clear a selection. This is essentially the reset we were looking for and was hidden under our noses all along. However, one big issue with this was that when we double clicked to reset our views, it would clear the boxplot completely and leave no fields to group by. We fixed this issue by changing some parameters so when we reset, it wouldn't affect the box plot and keep it as it was. One limitation that we see is that our double click is a global reset (clears every change we made to every view) so we can't reset a specific view. This is something we learned about Altair/Vega-Lite. In the end we decided that making this option would be pretty complex to do and not make sense in our view since if we reset one view specifically, it wouldn't match what the other views show.
+
+
+<img width="563" height="28" alt="image" src="https://github.com/user-attachments/assets/dbb3152d-c1ac-43a8-97c8-924a8325ba6a" />
+
+Making clear = False allows the boxplot to be unaffected by the double click reset
+
+
+
+
+
+
+Another challenge we encountered was when we were trying to display the views together in a presentable format. In our first attempt, we found that the 4 visualizations had different sizes when putting them together. Moreover, our legend from the heat map was nowhere near the actual heat map. This was challenging because one, we had little to no experience/knowledge in combining different visuals and making it actually runnable, and two the library/approach we used, Altair had no built in panel layout. We tried changing the spacing values of each rectangle so they would become aligned but we found no luck and everything just looked the same. The resolution we found was to replace the panel values with hard coded dimensions. This way, all the tiles in the same row have equal height and are able to be side by side. We also made the heatmap legend and the boxplot bubbles share one BAND row so they stay in the position we want. A limitation of this approach is that all the sizes are hard-coded so the layout cannot be resized. We think that this is a good tradeoff given the scope of this project. We learned that Altair can't do everything and it's easiest if we make everything explicit. 
+
+
+Our original version 
+
+<img width="882" height="678" alt="image" src="https://github.com/user-attachments/assets/055a2780-ef47-4fdc-95a1-f6d77048455d" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Collaborations 
+
+Member	Data	Visualizations/code	Analysis & writing	Commits
+Aidan Pina	Collected 5/8 streams; data dictionary; CSV conversion	[e.g. cleaning script, if his]	Half of the written portions for each assignment; 3 Assignment 1 sketches	[links]
+Mohmed Patel	Collected 3/8 streams	Visualizations for Assignments 2, 3 and 4	Half of the written portions for each assignment; 3 Assignment 1 sketches; [markdown writeup sections]	[links]****
+
+
+
+
+
+We collaborated on every assignment as equally as possible, and design decisions, analysis and writing were shared between us. Some work was done individually, such as the data collection and the data dictionary. See our GitHub repository for a rough picture of who did what. A commit under one person's name does not mean they did all the work in that file, since the other person may have started it or contributed to it.
+
 
 
 
