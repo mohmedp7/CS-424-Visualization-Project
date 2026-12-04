@@ -3,7 +3,7 @@
 #### Aidan Pina
 #### Mohmed Patel
 
-# Task 1: 
+# Task 1: Build Your Final Visual Analytics Interface
 
 <img width="1004" height="817" alt="image" src="https://github.com/user-attachments/assets/934765d6-3706-4e6a-a55d-93ce6971134c" />
 
@@ -28,7 +28,7 @@ After (allows brushing and can be filterd using other views)
 
 
 
-# Task 2
+# Task 2: Investigate Your Data and Report Findings
 
 ## DQ1:
 
@@ -119,7 +119,7 @@ One of our original domain questions was whether certain clothing types or style
 Because of this limitation we can’t accurately determine which clothing types generate the most bidding activity or buyer engagement. In the future we could record the number of bids, unique bidders, and viewer counts for each item to better understand the relationship between buyer engagement and final selling prices.
 
 
-# TASK 3: 
+# Task 3: Document the Evolution of Your Project
 
 Assignment 1:
 
@@ -180,7 +180,7 @@ Overall our understanding of the Whatnot environment became more complex as the 
 
 
 
-# Task 4 
+# Task 4: Development Process and Individual Contributions
 
 
 One challenge we encountered was figuring out how to return the dashboard to its original state. We found that while we were exploring our linked view that we didn't have a way to return to the beginning. This was difficult for us because we had no experience with Altair and later on knowing that Altair has no built in reset all implementation. From what we knew at the moment the only way to get back to the original state was to rerun the code. We did not want that to be the only way to reset so we tried to find alternatives. Our resolution to this challenge was that we found out that Altair is a python library that generates Vega-Lite specifications. From there, we learned that Vega-Lite had a default behavior of being able to double click to clear a selection. This is essentially the reset we were looking for and was hidden under our noses all along. However, one big issue with this was that when we double clicked to reset our views, it would clear the boxplot completely and leave no fields to group by. We fixed this issue by changing some parameters so when we reset, it wouldn't affect the box plot and keep it as it was. One limitation that we see is that our double click is a global reset (clears every change we made to every view) so we can't reset a specific view. This is something we learned about Altair/Vega-Lite. In the end we decided that making this option would be pretty complex to do and not make sense in our view since if we reset one view specifically, it wouldn't match what the other views show.
@@ -189,9 +189,6 @@ One challenge we encountered was figuring out how to return the dashboard to its
 <img width="563" height="28" alt="image" src="https://github.com/user-attachments/assets/dbb3152d-c1ac-43a8-97c8-924a8325ba6a" />
 
 Making clear = False allows the boxplot to be unaffected by the double click reset
-
-
-
 
 
 
@@ -216,7 +213,7 @@ Member | Data | Visualizations/code | Analysis & writing |
 
 
 
-We collaborated on every assignment as equally as possible, and design decisions, analysis and writing were shared between us. Some work was done individually, such as the data collection and the data dictionary. See our GitHub repository for a rough picture of who did what. A commit under one person's name does not mean they did all the work in that file, since the other person may have started it or contributed to it. The table above gives a good idea of who did what. 
+We collaborated on every assignment as equally as possible, and design decisions, analysis and writing were shared between us. Some work was done individually, such as the data collection and the data dictionary. See our GitHub repository for a **rough** picture of who did what. We didn't put commit links here because a commit under one person's name does not mean they did all the work in that file, since the other person may have started it or contributed to it. The table above gives a good idea of who did what. 
 
 
 
