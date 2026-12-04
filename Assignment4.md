@@ -18,7 +18,7 @@ Before
 
 <img width="781" height="411" alt="image" src="https://github.com/user-attachments/assets/7d139b0f-2c59-4738-933d-886544cf31ca" />
 
-After (allows brushing and can be filterd using other views)
+After (allows brushing and can be filtered using other views)
 
 <img width="472" height="326" alt="image" src="https://github.com/user-attachments/assets/29f44516-80d7-4cc9-9fa6-576ab7a66174" />
 
@@ -36,12 +36,12 @@ After (allows brushing and can be filterd using other views)
 
   
 
-Analytical process: We used our heatmap to compare the average ending bids across different clothing types and sizes. We looked at the color shade of each cell while also considering the number of items represented by each cell. We then used the Type option in our ending bid distribution visualization to compare the median, spread, and outliers of each clothing category. This allowed us to see whether higher averages were representative of the clothing type or simply caused by a few expensive items.
+Analytical Process: We used our heatmap to compare the average ending bids across different clothing types and sizes. We looked at the color shade of each cell while also considering the number of items represented by each cell. We then used the Type option in our ending bid distribution visualization to compare the median, spread, and outliers of each clothing category. This allowed us to see whether higher averages were representative of the clothing type or simply caused by a few expensive items.
 
 
-Finding: We found that clothing type appears to have a stronger relationship with ending bid than clothing size. Jackets generally had higher ending bids compared to other clothing types. However there was no clear indication of any clothing sizes being consistently sold for more.
+Findings: We found that clothing type appears to have a stronger relationship with ending bid than clothing size. Jackets generally had higher ending bids compared to other clothing types. However there was no clear indication of any clothing sizes being consistently sold for more.
 
-**Supporting evidence:**
+**Supporting Evidence:**
 
 
 Measurement|Result|
@@ -67,7 +67,7 @@ Interpretation and limitations: This suggests that the type of clothing being au
 
 ### Analytical question: Does the type of auction format, traditional Auction or Sudden Death, affect the final selling price of an item?
 
-**Analytical process**: We used our horizontal bar chart to compare the mean ending bid of each stream. We compared streams based on their auction format to see whether one format consistently performed better than the other. Our interface also allows us to select individual streams and change the ending bid distribution to group items by Bid Type for further comparison.
+**Analytical Process**: We used our horizontal bar chart to compare the mean ending bid of each stream. We compared streams based on their auction format to see whether one format consistently performed better than the other. Our interface also allows us to select individual streams and change the ending bid distribution to group items by Bid Type for further comparison.
 
 
 **Findings**: We found that Sudden Death shows generally had higher stream-level average ending bids than Auction shows. But that does not mean Sudden Death guarantees higher selling prices since some Auction streams performed better than certain Sudden Death streams.
